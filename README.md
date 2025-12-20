@@ -549,6 +549,21 @@ Contributions are welcome! Feel free to:
 
 ---
 
+
+## 📄 Screenshots
+
+<img width="1893" height="883" alt="image" src="https://github.com/user-attachments/assets/82d2104a-6ef0-4296-bac5-b487428b5107" />
+
+---
+<img width="1890" height="873" alt="image" src="https://github.com/user-attachments/assets/5052d160-fa88-49d7-9d33-fa17f00310d6" />
+
+
+---
+<img width="1894" height="880" alt="image" src="https://github.com/user-attachments/assets/0e923536-f109-4153-ae22-b0738c84c556" />
+
+
+---
+
 ## 📄 License
 
 MIT License - feel free to use this project for personal or commercial purposes.
@@ -557,7 +572,7 @@ MIT License - feel free to use this project for personal or commercial purposes.
 
 ## 👨‍💻 Author
 
-Built with ♥ using Node.js, PostgreSQL & Neon Design
+Built with Muhammad Asad ♥ using Node.js, PostgreSQL & Neon Design
 
 ---
 
